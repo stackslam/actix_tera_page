@@ -11,7 +11,10 @@ categories = ["web-programming"]
 repository = "https://github.com/stackslam/actix_tera_page"
 
 [dependencies]
-actix-web = "4"
+actix-web = { version = "4", default-features = false }
 futures-util = "0.3"
 log = "0.4"
 tera = "1"
+
+[dev-dependencies]
+actix-web = { version = "4", default-features = false, features = ["macros"] }
